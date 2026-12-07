@@ -8,7 +8,7 @@ mpyg321==2.2.4
 mutagen==1.48.1
 pydub==0.25.1
 # Transcriptor
-SpeechRecognition==3.17.0
+SpeechRecognition==3.18.0
 # Translator
 deep_translator==1.11.4
 # Recorder
